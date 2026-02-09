@@ -1,0 +1,5 @@
+-télechargez xampp
+-Démarrez Apache et Mysql
+-tapez "php -S localhost:8000" dans la cmd à l'emplacement du dossier du projet
+-Accedez au navigateur à l'adresse:"http:\\localhost:8000"
+-la bdd s'appelle "my_book_shop"

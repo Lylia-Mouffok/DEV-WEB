@@ -1,0 +1,232 @@
+*{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-family: verdana;
+	box-sizing: border-box;
+}
+a{
+	text-decoration: none;
+	color: black;
+}
+
+
+
+/*Nav*/
+#nav1{
+	background-color: #e8ded1;/*beige*/
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: 60px;
+	box-sizing: border-box;
+}
+#nav1 button{
+	padding: 10px;
+	border-radius: 5px;
+}
+#logo{
+	font-weight: bold;
+}
+#nav2{
+	background-color: lightblue;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: 60px;
+	box-sizing: border-box;
+}
+#nav1 a,#nav2 a{
+	margin: 0 20px ;
+}
+/*Slider*/
+
+.slider{
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: lightgrey;
+}
+
+.slider img.img-livre{
+	height: 500px;
+	box-shadow: 0 0 10px black;
+}
+.slider div.slide{
+	display: none;
+}
+.slider div.active{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 50px;
+	width: 100%;
+	animation: fadeIn 1s;
+}
+@keyframes fadeIn{
+	0% { opacity:0; }
+	100% {opacity: 100%}
+}
+.pointer{
+	cursor: pointer;
+}
+/*Index*/
+.index-cat{
+	text-align: center;
+	background-color: lightblue;
+	padding: 50px;
+}
+
+.cat-boxes{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+
+}
+.cat-box{
+	padding: 20px;
+	border: 1px solid grey;
+	margin: 20px;
+	border-radius: 5px;
+}
+.cat-box img{
+	width: 100%;
+	margin: 5px;
+}
+
+.livres-pref{
+	display: flex;
+	align-items: center;
+	background-color: lightcoral;
+	text-align: center;
+}
+
+.livres-pref img,.livres-pref h2{
+	width: 50%;
+}
+.livres-pref h2{
+	padding: 20px;
+}
+/*Footer*/
+footer{
+	background-color: grey;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	height: 400px;
+}
+footer nav{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	height: 100%;
+}
+
+/*Autres pages*/
+main{
+	margin: 50px;
+}
+
+/*infos_livre*/
+article.infos-box{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+article.infos-box img{
+	height: 500px;
+	margin: 50px;
+}
+span.attribut{
+	font-weight: bold;
+	margin-right: 10px;
+}
+article section{
+	line-height: 1.4;
+	max-width: 700px;
+	position: relative;
+}
+article section p{
+	margin: 16px 0;
+}
+article section button{
+	padding: 10px;
+	border-radius: 5px;
+	position: absolute;
+	right: 0;
+	margin: 20px 0;
+}
+article section h1{
+	margin-bottom: 30px;
+	font-size: 30px;
+}
+
+/*Contact*/
+textarea{
+	background-color: #eee;
+	padding: 20px;
+	border-radius: 10px;
+}
+form{
+	text-align: center;
+}
+form *{
+	margin: 5px 0;
+}
+form #submit, /*Tous les livres*/ div#livre button{
+	border-radius: 5px;
+	padding: 10px 20px;
+	background-color: lightblue;
+	cursor: pointer;
+}
+
+/*Tous les livres*/
+section#cat-et-livres{
+	display: flex;
+	justify-content: space-between;
+}
+section#categories{
+	border: 1px solid #bbb;
+	border-radius: 10px;
+	padding: 20px;
+	margin: 20px;
+	height: 100%;
+}
+section#categories ul{
+	list-style-type: none;
+}
+section#categories li:hover{
+	text-decoration: underline;
+	cursor: pointer;
+}
+section#categories h3{
+	background-color: #bbb;
+	padding: 5px;
+}
+div#livre{
+	border: 1px solid grey;
+	border-radius: 10px;
+	padding: 20px 10px;
+	margin: 20px 10px;
+	background-color: #eeeeee;
+	width: 300px;
+	height: 400px;
+	text-align: center;
+}
+div#livre *{text-align: center;}
+.edit{
+	width: 40px;
+}
+div#livre img{
+	height: 200px;
+}
+.livres{
+	width: 80%;
+}
+.visible{
+	border: 1px solid grey;
+}
+.green{ color:green; }
+.red{ color:red }
+.souligne{ text-decoration:underline; }
